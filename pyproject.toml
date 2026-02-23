@@ -1,0 +1,9 @@
+[project]
+name = "lora-attrib-sdxl"
+version = "0.1.0"
+description = "SDXL LoRA sensitivity heatmaps via same-latent denoiser deltas"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["lora_attrib"]
